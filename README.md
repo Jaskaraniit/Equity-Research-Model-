@@ -1,37 +1,41 @@
-1. Overview
-This Excel-based financial model provides a full Equity Research Valuation for Apple Inc. (AAPL). The model incorporates multiple valuation methodologies and produces an investment recommendation based on fundamental analysis.
-The model has been designed to simulate professional equity research reports as used in Investment Banking, Equity Research, and Buy-Side roles.
-2. Contents
-Model Structure:
-•	Inputs Sheet - All key assumptions and drivers centralized
-•	DCF Forecast Sheet - 5-year forecast of revenue, EBIT, and Free Cash Flow
-•	DCF Valuation Sheet - Present value of forecasted cash flows and terminal value
-•	Public Comps Sheet - Relative valuation vs peer group
-•	Valuation Summary Sheet - Consolidation of multiple valuation approaches
-•	Sensitivity Analysis Sheet - Impact of WACC and terminal growth assumptions
-•	Charts Sheet - Visualization of revenue, free cash flow, and valuation drivers
-3. Key Assumptions
-•	Revenue Growth: 6% CAGR (5 years)
-•	EBIT Margin: 30%
-•	Tax Rate: 16%
-•	WACC: 8%
-•	Terminal Growth Rate: 3%
-•	Public Comparables: Microsoft, Alphabet, Amazon, Meta, Nvidia
-4.  Valuation Summary
-Method	Implied Share Price
-DCF	$155
-Public Comps	$185
-Historical P/E	$165
-Weighted Average Target Price	$170
-5. Investment Recommendation
-HOLD - At the current price ($190), Apple appears fully valued relative to its fundamental valuation, though long-term prospects remain attractive.
-6. Tools Used
-•	Microsoft Excel (Financial Model)
-•	LaTeX (Full Equity Research Write-Up Report)
-7. Notes
-•	Structure and formatting simulate real-world Investment Banking equity research deliverables.
-8.  Potential Extensions
-•	Full scenario analysis (Bull, Base, Bear)
-•	AI growth segment forecasting
-•	Segment-level revenue modeling
-•	Expanded Comps universe (international peers)
+# Equity research: Apple Inc. (AAPL)
+
+A valuation of Apple by three methods, with a written report. Student work from June 2025; the figures are those of the report and are not updated.
+
+| Method | Implied share price |
+|---|---|
+| Discounted cash flow | $155 |
+| Peer multiples | $185 |
+| Historical P/E | $165 |
+| **Target price, weighted** | **$170** |
+
+**Recommendation in the report: hold,** at a share price of $190. Apple looked fully valued against its fundamentals.
+
+## Assumptions of the DCF
+
+| | |
+|---|---|
+| Revenue growth, five years | 6% a year |
+| EBIT margin | 30% |
+| Tax rate | 16% |
+| WACC | 8% |
+| Terminal growth | 3% |
+
+The result depends heavily on the last two. In the sensitivity table of the workbook the terminal value moves from $1,275B to $3,467B between WACC 10% with 2% growth and WACC 7% with 4% growth.
+
+## Files
+
+- [Equity_Research_Report.pdf](Equity_Research_Report.pdf): company, industry, financials, thesis, valuation, risks
+- [Apple_Equity_Research_Model.xlsx](Apple_Equity_Research_Model.xlsx): the numbers behind it
+
+| Sheet | Content |
+|---|---|
+| Financial Overview | Revenue, income, cash flow, debt, multiples |
+| Valuation Summary | Implied prices of the three methods |
+| DCF Sensitivity | Terminal value by WACC and growth, in billion dollars |
+| Comparable Multiples | Apple, Microsoft, Alphabet and Meta |
+| Dashboard | Target prices with a chart |
+
+The workbook stores calculated values, not formulas. The report also compares Apple with Amazon and Nvidia.
+
+Not investment advice.
